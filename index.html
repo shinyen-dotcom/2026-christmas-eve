@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Eve Service 2026 — Program Rundown & Technical Cue Sheet</title>
+
+  <!-- Google Fonts: Inter + Noto Sans SC for crisp English & Chinese typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            evergreen: '#1B4332',
+            evergreenDark: '#122E22',
+            crimson: '#9B2226',
+            crimsonSoft: '#FDF2F2',
+            sage: '#F4F7F5',
+            sageBorder: '#D8E3DC',
+            mutedGold: '#B08968',
+            goldAccent: '#E9C46A',
+            charcoal: '#222222',
+          },
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base typography & readability enhancements */
+    body {
+      font-family: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      color: #222222;
+      background-color: #FFFFFF;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Custom checkbox styling for team checklists */
+    .cue-checkbox:checked + span {
+      text-decoration: line-through;
+      color: #6B7280;
+    }
+
+    /* Print styles for clean PDF export & physical distribution */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        font-size: 11pt;
+        line-height: 1.45;
+        background: #FFFFFF !important;
+        color: #222222 !important;
+      }
+      .print-section {
+        display: block !important;
+        break-inside: avoid;
+      }
+      .cue-card, tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .header-banner {
+        background-color: #1B4332 !important;
+        color: #FFFFFF !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .highlight-lighting {
+        background-color: #FDF2F2 !important;
+        border-left: 4px solid #9B2226 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .badge-print {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .container-main {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+      .shadow-sm, .shadow-md {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-charcoal min-h-screen">
+
+  <!-- Sticky Top Utility Bar (Hidden when printing) -->
+  <nav class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-sageBorder shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-crimson"></span>
+          <span class="font-semibold text-evergreen text-sm sm:text-base tracking-tight">
+            Christmas Eve 2026
+          </span>
+        </div>
+        <!-- Quick Jump Links -->
+        <div class="hidden md:flex items-center gap-1 text-sm">
+          <a href="#section-overview" class="px-2.5 py-1 rounded-md text-gray-600 hover:text-evergreen hover:bg-sage transition">Overview</a>
+          <a href="#section-detailed" class="px-2.5 py-1 rounded-md text-gray-600 hover:text-evergreen hover:bg-sage transition">Detailed Rundown</a>
+          <a href="#section-checklists" class="px-2.5 py-1 rounded-md text-gray-600 hover:text-evergreen hover:bg-sage transition">Team Checklists</a>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button
+          id="printBtn"
+          onclick="window.print()"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-evergreen hover:bg-evergreenDark text-white text-sm font-medium transition shadow-sm cursor-pointer"
+          aria-label="Print or Save as PDF"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+          </svg>
+          <span>Print / Save as PDF</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Header Banner -->
+  <header class="header-banner bg-evergreen text-white border-b-4 border-goldAccent">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      <div class="flex flex-col gap-3">
+        <p class="uppercase tracking-widest text-xs sm:text-sm text-goldAccent font-semibold">
+          Program Rundown &amp; Technical Cue Sheet
+        </p>
+        <h1 class="text-2xl sm:text-4xl font-bold leading-tight tracking-tight">
+          CHRISTMAS EVE SERVICE 2026
+        </h1>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-sm sm:text-base text-emerald-50">
+          <div class="flex items-center gap-2">
+            <span class="text-goldAccent font-semibold">Theme:</span>
+            <span class="font-semibold text-white text-lg">卸下。回家</span>
+          </div>
+          <span class="hidden sm:inline text-emerald-300/60">|</span>
+          <div>
+            <span class="text-goldAccent font-semibold">Date:</span>
+            <span>Thursday, December 24, 2026</span>
+          </div>
+          <span class="hidden sm:inline text-emerald-300/60">|</span>
+          <div>
+            <span class="text-goldAccent font-semibold">Emcees:</span>
+            <span>Pr Belinda &amp; Pr Lucia</span>
+          </div>
+        </div>
+        <p class="mt-2 text-sm text-emerald-100/90 max-w-3xl">
+          Distribution Copy: For all participating ministries, presenters, emcees, PA/AV crew, ushers, befrienders, and refreshment team.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="container-main max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-10">
+
+    <!-- View Filter Tabs (Hidden when printing) -->
+    <div class="no-print flex flex-wrap items-center gap-2 border-b border-sageBorder pb-4" role="tablist" aria-label="Section Views">
+      <span class="text-sm font-semibold text-gray-500 mr-2">View:</span>
+      <button data-view="all" class="view-tab px-4 py-2 rounded-lg text-sm font-semibold transition bg-evergreen text-white cursor-pointer">
+        All
+      </button>
+      <button data-view="overview" class="view-tab px-4 py-2 rounded-lg text-sm font-semibold transition bg-sage text-charcoal hover:bg-sageBorder cursor-pointer">
+        Overview
+      </button>
+      <button data-view="detailed" class="view-tab px-4 py-2 rounded-lg text-sm font-semibold transition bg-sage text-charcoal hover:bg-sageBorder cursor-pointer">
+        Detailed Rundown
+      </button>
+      <button data-view="checklists" class="view-tab px-4 py-2 rounded-lg text-sm font-semibold transition bg-sage text-charcoal hover:bg-sageBorder cursor-pointer">
+        Team Checklists
+      </button>
+    </div>
+
+    <!-- =====================================================
+         SECTION 1: PROGRAM OVERVIEW
+         ===================================================== -->
+    <section id="section-overview" class="print-section space-y-4">
+      <div class="flex items-center justify-between border-b-2 border-evergreen pb-2">
+        <h2 class="text-xl sm:text-2xl font-bold text-evergreen flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-evergreen text-white text-sm font-bold">1</span>
+          Program Overview
+        </h2>
+        <span class="text-sm text-gray-500 font-medium">8:15 PM – 10:10 PM</span>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-sageBorder shadow-sm">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-evergreen text-white text-sm sm:text-base">
+              <th class="py-3.5 px-4 sm:px-6 font-semibold w-32 sm:w-40">Time</th>
+              <th class="py-3.5 px-4 sm:px-6 font-semibold">Program Item</th>
+              <th class="py-3.5 px-4 sm:px-6 font-semibold w-48 sm:w-64">In Charge</th>
+            </tr>
+          </thead>
+          <tbody id="overview-tbody" class="divide-y divide-sageBorder text-[15px] sm:text-base">
+            <!-- Populated by JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: DETAILED RUNDOWN & TECHNICAL / STAGE CUES
+         ===================================================== -->
+    <section id="section-detailed" class="print-section space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-evergreen pb-2">
+        <h2 class="text-xl sm:text-2xl font-bold text-evergreen flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-evergreen text-white text-sm font-bold">2</span>
+          Detailed Rundown &amp; Technical / Stage Cues
+        </h2>
+        <span class="text-sm text-gray-500 font-medium">7:15 PM – 10:10 PM</span>
+      </div>
+
+      <!-- Team Filter Chips for Detailed Cues (Hidden when printing) -->
+      <div class="no-print flex flex-wrap items-center gap-2 bg-sage p-3 rounded-xl border border-sageBorder">
+        <span class="text-sm font-semibold text-evergreen mr-1">Filter by Role / Team:</span>
+        <button data-team="all" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-crimson text-white cursor-pointer">
+          All
+        </button>
+        <button data-team="emcee" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          Emcee
+        </button>
+        <button data-team="pa-av" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          PA/AV &amp; Lighting
+        </button>
+        <button data-team="sunday-school" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          Sunday School
+        </button>
+        <button data-team="skit" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          Skit
+        </button>
+        <button data-team="pw" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          P&amp;W
+        </button>
+        <button data-team="sermon" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          Sermon/Calling
+        </button>
+        <button data-team="hospitality" class="team-chip px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-white text-charcoal border border-sageBorder hover:border-evergreen cursor-pointer">
+          Hospitality/Refreshments
+        </button>
+      </div>
+
+      <!-- Responsive Cue Cards / Table Container -->
+      <div id="detailed-cues-list" class="space-y-3">
+        <!-- Populated by JavaScript -->
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: QUICK-REFERENCE CHECKLIST BY TEAM
+         ===================================================== -->
+    <section id="section-checklists" class="print-section space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-evergreen pb-2">
+        <h2 class="text-xl sm:text-2xl font-bold text-evergreen flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-evergreen text-white text-sm font-bold">3</span>
+          Quick-Reference Checklist by Team
+        </h2>
+        <button
+          id="resetChecklistBtn"
+          class="no-print self-start sm:self-auto text-sm font-medium text-crimson hover:underline cursor-pointer"
+        >
+          Reset all checkboxes
+        </button>
+      </div>
+
+      <p class="no-print text-sm text-gray-600">
+        Tap or click each item to tick it off as you prepare or complete cues during the service.
+      </p>
+
+      <!-- 2x2 Grid of Team Cards -->
+      <div id="checklists-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Populated by JavaScript -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-sageBorder bg-sage">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-gray-600">
+      <p>
+        <strong class="text-evergreen">Christmas Eve Service 2026</strong> &mdash; 卸下。回家
+      </p>
+      <p>Thursday, December 24, 2026</p>
+    </div>
+  </footer>
+
+  <!-- Application Script -->
+  <script>
+    // 1. Program Overview Data (Updated from PDF)
+    const overviewItems = [
+      { time: '8:15 PM', item: 'Housekeeping (exits and toilets)', charge: 'Pr Belinda & Pr Lucia' },
+      { time: '8:29 PM', item: 'Welcome', charge: 'Pr Belinda & Pr Lucia' },
+      { time: '8:30 PM', item: 'Sunday School', charge: 'Joanne Teh' },
+      { time: '8:40 PM', item: 'Emcee - Introduce the Skit', charge: 'Pr Belinda & Pr Lucia' },
+      { time: '8:40 PM', item: 'Skit', charge: 'Nancy' },
+      { time: '8:50 PM', item: 'Praise & Worship', charge: 'Abby' },
+      { time: '9:00 PM', item: 'Testimony Video', charge: 'Jin Sern' },
+      { time: '9:15 PM', item: 'Emcee - Introduce Speaker', charge: 'Pr Belinda & Pr Lucia' },
+      { time: '9:15 PM', item: '卸下。回家 (Sermon)', charge: 'Pr Tan & Sis Yee Bin' },
+      { time: '9:45 PM', item: 'Reflection Song (回家) + Calling', charge: 'Abby / Pr Tan / Rev Teng' },
+      { time: '9:55 PM', item: 'Announcement', charge: 'Rev Teng' },
+      { time: '10:00 PM', item: 'Silent Night', charge: 'Abby / All Presenters' },
+      { time: '10:05 PM', item: 'Benediction', charge: 'Rev Teng' },
+      { time: '10:05 PM', item: 'We Wish You a Merry Christmas', charge: 'All' },
+      { time: '10:10 PM', item: 'Emcee (Closing)', charge: 'Pr Belinda' },
+      { time: '10:10 PM', item: 'Refreshments', charge: 'Ong Geok Hua' }
+    ];
+
+    // 2. Detailed Rundown & Technical / Stage Cues Data (Updated from PDF)
+    const detailedCues = [
+      {
+        time: '7:15 PM',
+        segment: 'New Friend Registration Counter + Gifts + Briefing',
+        charge: 'Pr Lucia & Timothy',
+        notes: 'Set up counter and ensure all gifts are ready.',
+        teams: ['hospitality'],
+        badges: [{ label: 'Hospitality', type: 'hospitality' }]
+      },
+      {
+        time: '7:30 PM',
+        segment: 'Welcoming Guests',
+        charge: 'Ushers (Pr Lucia)',
+        notes: 'Ushers to start welcoming attendees.',
+        teams: ['hospitality'],
+        badges: [{ label: 'Hospitality', type: 'hospitality' }]
+      },
+      {
+        time: '8:15 PM',
+        segment: 'Welcome & Housekeeping',
+        charge: 'Pr Belinda & Pr Lucia',
+        notes: 'Run through exits and toilets. PA station to start looping the slides.',
+        teams: ['emcee', 'pa-av'],
+        badges: [
+          { label: 'Emcee', type: 'emcee' },
+          { label: 'PA/AV', type: 'media' }
+        ]
+      },
+      {
+        time: '8:29 PM',
+        segment: 'Kick Start the Night',
+        charge: 'Pr Belinda & Pr Lucia',
+        notes: 'Emcee to officially kick start the night.',
+        teams: ['emcee'],
+        badges: [{ label: 'Emcee', type: 'emcee' }]
+      },
+      {
+        time: '8:30 PM',
+        segment: 'Sunday School - Singing',
+        charge: 'Joanne Teh',
+        notes: '2 Choir mics to be ready. ** Stage lights OFF on main stage; focus only on choir area. Dancers for next item to be on stage.',
+        highlightLighting: true,
+        teams: ['sunday-school', 'pa-av'],
+        badges: [
+          { label: 'Sunday School', type: 'stage' },
+          { label: 'PA / Audio', type: 'pa' },
+          { label: 'Lighting Cue', type: 'lighting' }
+        ]
+      },
+      {
+        time: '8:30 PM',
+        segment: 'Sunday School - Dancing',
+        charge: 'Joanne Teh',
+        notes: '(Dancers on stage)',
+        teams: ['sunday-school'],
+        badges: [{ label: 'Sunday School', type: 'stage' }]
+      },
+      {
+        time: '8:40 PM',
+        segment: 'Introduce Skit & Skit',
+        charge: 'Pr Belinda & Pr Lucia / Nancy',
+        notes: '4 wireless mics + 1 wireless mic for narrator.',
+        teams: ['emcee', 'skit', 'pa-av'],
+        badges: [
+          { label: 'Emcee', type: 'emcee' },
+          { label: 'Skit', type: 'stage' },
+          { label: 'PA / Audio', type: 'pa' }
+        ]
+      },
+      {
+        time: '8:50 PM',
+        segment: 'Praise & Worship',
+        charge: 'Abby',
+        notes: '3 wireless mics, 1 output for drummer & music stands.',
+        teams: ['pw', 'pa-av'],
+        badges: [
+          { label: 'P&W', type: 'stage' },
+          { label: 'PA / Audio', type: 'pa' }
+        ]
+      },
+      {
+        time: '9:00 PM',
+        segment: 'Emcee & Testimony Video',
+        charge: 'Pr Belinda & Pr Lucia / PA Station',
+        notes: 'PA station to play the testimony video.',
+        teams: ['emcee', 'pa-av'],
+        badges: [
+          { label: 'Emcee', type: 'emcee' },
+          { label: 'PA/AV', type: 'media' }
+        ]
+      },
+      {
+        time: '9:15 PM',
+        segment: 'Emcee & Sermon: 卸下。回家',
+        charge: 'Pr Belinda & Pr Lucia / Pr Tan & Sis Yee Bin',
+        notes: 'Headworn mics for speaker and interpreter.',
+        teams: ['emcee', 'sermon', 'pa-av'],
+        badges: [
+          { label: 'Emcee', type: 'emcee' },
+          { label: 'Sermon', type: 'sermon' },
+          { label: 'PA / Audio', type: 'pa' }
+        ]
+      },
+      {
+        time: '9:45 PM',
+        segment: '回家 (P&W) + 呼召 + 祷告',
+        charge: 'Abby / Pr Tan / Rev Teng',
+        notes: 'Altar call by Pr Tan and prayer led by Rev Teng.',
+        teams: ['pw', 'sermon'],
+        badges: [
+          { label: 'P&W', type: 'stage' },
+          { label: 'Calling', type: 'sermon' }
+        ]
+      },
+      {
+        time: '9:55 PM',
+        segment: '回家 (P&W) - Follow-up',
+        charge: 'Abby / Befrienders (Pr Lucia)',
+        notes: 'Befrienders will lead those who come out to the MPH.',
+        teams: ['pw', 'hospitality'],
+        badges: [
+          { label: 'P&W', type: 'stage' },
+          { label: 'Hospitality', type: 'hospitality' }
+        ]
+      },
+      {
+        time: '9:57 PM',
+        segment: 'Announcement',
+        charge: 'Rev Teng',
+        notes: 'Key announcements.',
+        teams: ['sermon'],
+        badges: [{ label: 'Rev Teng', type: 'emcee' }]
+      },
+      {
+        time: '10:00 PM',
+        segment: 'Silent Night',
+        charge: 'Abby / All Presenters',
+        notes: 'All presenters slowly come on stage.',
+        teams: ['pw', 'sunday-school', 'skit', 'sermon'],
+        badges: [{ label: 'P&W / All Presenters', type: 'stage' }]
+      },
+      {
+        time: '10:05 PM',
+        segment: 'Benediction',
+        charge: 'Rev Teng',
+        notes: 'Refreshment team to get ready.',
+        teams: ['sermon', 'hospitality'],
+        badges: [
+          { label: 'Rev Teng', type: 'emcee' },
+          { label: 'Hospitality', type: 'hospitality' }
+        ]
+      },
+      {
+        time: '10:05 PM',
+        segment: 'We Wish You a Merry Christmas',
+        charge: 'All',
+        notes: 'Congregational / all-team finale.',
+        teams: ['pw', 'emcee', 'sunday-school', 'skit', 'sermon', 'hospitality'],
+        badges: [{ label: 'All', type: 'stage' }]
+      },
+      {
+        time: '10:10 PM',
+        segment: 'Refreshments',
+        charge: 'Refreshment Team',
+        notes: 'Served in MPH.',
+        teams: ['hospitality'],
+        badges: [{ label: 'Refreshments', type: 'hospitality' }]
+      }
+    ];
+
+    // 3. Quick-Reference Checklists Data
+    const teamChecklists = [
+      {
+        id: 'pa',
+        title: 'PA / Audio & Mics',
+        accent: 'border-t-evergreen',
+        items: [
+          '8:30 PM Sunday School Singing: 2 choir mics ready',
+          '8:40 PM Skit: 4 wireless mics + 1 for narrator',
+          '8:50 PM Praise & Worship: 3 wireless mics + 1 output for drummer',
+          '9:15 PM Sermon (卸下。回家): Headworn mics for speaker and interpreter'
+        ]
+      },
+      {
+        id: 'media',
+        title: 'Media & Lighting',
+        accent: 'border-t-crimson',
+        items: [
+          '8:15 PM: PA station starts looping slides',
+          '8:30 PM Sunday School Singing: Main stage lights OFF; focus lights only on choir area',
+          '9:00 PM: Play Testimony Video'
+        ]
+      },
+      {
+        id: 'stage',
+        title: 'Stage & Logistics',
+        accent: 'border-t-mutedGold',
+        items: [
+          '8:35 PM: Dancers move on stage for Sunday School dancing',
+          '8:50 PM: Music stands set for Praise & Worship',
+          '10:00 PM: All presenters slowly come on stage for Silent Night'
+        ]
+      },
+      {
+        id: 'hospitality',
+        title: 'Hospitality & Care',
+        accent: 'border-t-evergreen',
+        items: [
+          '7:15 PM: New friend registration counter + gifts ready',
+          '7:30 PM: Ushers start welcoming',
+          '9:55 PM: Befrienders lead those who respond to the calling to the MPH',
+          '10:05 PM / 10:10 PM: Refreshment team gets ready; serve in MPH'
+        ]
+      }
+    ];
+
+    // Badge color map for high readability
+    const badgeStyles = {
+      pa: 'bg-emerald-50 text-evergreen border border-emerald-200',
+      media: 'bg-amber-50 text-amber-900 border border-amber-200',
+      lighting: 'bg-crimson text-white border border-crimson font-semibold',
+      stage: 'bg-stone-100 text-stone-800 border border-stone-300',
+      hospitality: 'bg-teal-50 text-teal-900 border border-teal-200',
+      emcee: 'bg-slate-100 text-slate-800 border border-slate-300',
+      sermon: 'bg-amber-100 text-amber-950 border border-amber-300'
+    };
+
+    // Render Section 1: Program Overview
+    function renderOverview() {
+      const tbody = document.getElementById('overview-tbody');
+      tbody.innerHTML = overviewItems.map((row, idx) => `
+        <tr class="${idx % 2 === 1 ? 'bg-sage' : 'bg-white'} hover:bg-emerald-50/40 transition-colors">
+          <td class="py-3.5 px-4 sm:px-6 font-bold text-crimson whitespace-nowrap">${row.time}</td>
+          <td class="py-3.5 px-4 sm:px-6 font-medium text-charcoal">${row.item}</td>
+          <td class="py-3.5 px-4 sm:px-6 text-gray-700">${row.charge}</td>
+        </tr>
+      `).join('');
+    }
+
+    // Render Section 2: Detailed Cues
+    function renderDetailedCues(filterTeam = 'all') {
+      const container = document.getElementById('detailed-cues-list');
+      const filtered = filterTeam === 'all'
+        ? detailedCues
+        : detailedCues.filter(cue => cue.teams.includes(filterTeam));
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<p class="text-gray-500 py-6 text-center bg-sage rounded-xl border border-sageBorder">No cues found for the selected team.</p>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map((cue, idx) => {
+        const isLighting = Boolean(cue.highlightLighting);
+        const cardClasses = isLighting
+          ? 'highlight-lighting bg-crimsonSoft border border-crimson/30 border-l-4 border-l-crimson'
+          : (idx % 2 === 1 ? 'bg-sage border border-sageBorder' : 'bg-white border border-sageBorder');
+
+        const badgesHtml = cue.badges.map(b => `
+          <span class="badge-print inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${badgeStyles[b.type] || badgeStyles.emcee}">
+            ${b.label}
+          </span>
+        `).join('');
+
+        return `
+          <article class="cue-card ${cardClasses} rounded-xl p-4 sm:p-5 shadow-sm transition-colors">
+            <div class="flex flex-col md:flex-row md:items-start gap-2 md:gap-6">
+              <!-- Time Column -->
+              <div class="md:w-28 shrink-0 flex items-center justify-between md:block">
+                <span class="text-lg sm:text-xl font-bold text-crimson tracking-tight">${cue.time}</span>
+              </div>
+
+              <!-- Main Cue Details -->
+              <div class="flex-1 space-y-1.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="text-base sm:text-lg font-bold text-evergreen">${cue.segment}</h3>
+                  <div class="flex flex-wrap gap-1.5">${badgesHtml}</div>
+                </div>
+                <p class="text-sm font-medium text-gray-600">
+                  <span class="text-mutedGold font-semibold">In Charge:</span> ${cue.charge}
+                </p>
+                <p class="text-[15px] sm:text-base ${isLighting ? 'font-semibold text-crimson' : 'text-charcoal'}">
+                  ${cue.notes}
+                </p>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Render Section 3: Team Checklists
+    function renderChecklists() {
+      const grid = document.getElementById('checklists-grid');
+      grid.innerHTML = teamChecklists.map(team => {
+        const itemsHtml = team.items.map((text, itemIdx) => {
+          const id = `chk-${team.id}-${itemIdx}`;
+          return `
+            <label for="${id}" class="flex items-start gap-3 p-2.5 rounded-lg hover:bg-sage cursor-pointer transition">
+              <input
+                type="checkbox"
+                id="${id}"
+                class="cue-checkbox mt-1 w-5 h-5 rounded border-gray-300 text-evergreen focus:ring-evergreen accent-evergreen shrink-0 cursor-pointer"
+              />
+              <span class="text-[15px] sm:text-base text-charcoal leading-snug select-none">${text}</span>
+            </label>
+          `;
+        }).join('');
+
+        return `
+          <div class="bg-white border border-sageBorder border-t-4 ${team.accent} rounded-xl p-5 shadow-sm flex flex-col gap-3">
+            <h3 class="text-lg font-bold text-evergreen border-b border-sageBorder pb-2">
+              ${team.title}
+            </h3>
+            <div class="space-y-1">
+              ${itemsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Setup View Filter Tabs
+    function setupViewTabs() {
+      const tabs = document.querySelectorAll('.view-tab');
+      const sections = {
+        overview: document.getElementById('section-overview'),
+        detailed: document.getElementById('section-detailed'),
+        checklists: document.getElementById('section-checklists')
+      };
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const view = tab.dataset.view;
+
+          // Update active tab styling
+          tabs.forEach(t => {
+            t.classList.remove('bg-evergreen', 'text-white');
+            t.classList.add('bg-sage', 'text-charcoal');
+          });
+          tab.classList.remove('bg-sage', 'text-charcoal');
+          tab.classList.add('bg-evergreen', 'text-white');
+
+          // Show/hide sections
+          Object.entries(sections).forEach(([key, el]) => {
+            if (view === 'all' || view === key) {
+              el.classList.remove('hidden');
+            } else {
+              el.classList.add('hidden');
+            }
+          });
+        });
+      });
+    }
+
+    // Setup Team Filter Chips
+    function setupTeamFilters() {
+      const chips = document.querySelectorAll('.team-chip');
+      chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          const team = chip.dataset.team;
+
+          chips.forEach(c => {
+            c.classList.remove('bg-crimson', 'text-white');
+            c.classList.add('bg-white', 'text-charcoal', 'border', 'border-sageBorder');
+          });
+          chip.classList.remove('bg-white', 'text-charcoal', 'border', 'border-sageBorder');
+          chip.classList.add('bg-crimson', 'text-white');
+
+          renderDetailedCues(team);
+        });
+      });
+    }
+
+    // Reset all checklist checkboxes
+    function setupChecklistReset() {
+      const resetBtn = document.getElementById('resetChecklistBtn');
+      resetBtn.addEventListener('click', () => {
+        document.querySelectorAll('.cue-checkbox').forEach(cb => {
+          cb.checked = false;
+        });
+      });
+    }
+
+    // Initialize Page
+    document.addEventListener('DOMContentLoaded', () => {
+      renderOverview();
+      renderDetailedCues('all');
+      renderChecklists();
+      setupViewTabs();
+      setupTeamFilters();
+      setupChecklistReset();
+    });
+  </script>
+</body>
+</html>
